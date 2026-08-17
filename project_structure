@@ -1,0 +1,28 @@
+User
+ │
+ ▼
+shopping_agent.py
+ │
+ │ 1. Discover tools
+ ▼
+MCP Client
+ │
+ │ HTTP
+ ▼
+http://127.0.0.1:8000/mcp
+ │
+ ▼
+shopping_server.py
+ │
+ ├── search_products
+ ├── get_product_details
+ └── compare_products
+
+
+
+ ai_shopping_mcp/
+│
+├── shopping_server.py
+├── shopping_agent.py
+├── .env
+└── pyproject.toml
